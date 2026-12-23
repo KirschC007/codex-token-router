@@ -1,0 +1,4 @@
+interface:
+  display_name: "Token-Router 2.0"
+  short_description: "Modellwahl prüfen: Qualität vor Abo-Verbrauch"
+  default_prompt: "Nutze $token-router für eine qualitätsorientierte Modellberatung. Empfiehl nur begründete Wechsel und ändere nichts selbst."
